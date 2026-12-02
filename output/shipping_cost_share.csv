@@ -1,0 +1,4 @@
+ship_mode,order_lines,shipping_pct_of_sales,margin_pct
+Delivery Truck,1146,0.8,4.3
+Express Air,983,0.7,12.4
+Regular Air,6270,0.6,14.7

@@ -1,0 +1,6 @@
+sub_category,ship_mode,order_lines,sales,profit,shipping_pct_of_sales
+Bookcases,Delivery Truck,187,822319.0,-33331.0,1.0
+Bookcases,Regular Air,2,333.0,-251.0,4.4
+Tables,Delivery Truck,323,1781257.0,-70554.0,1.0
+Tables,Regular Air,33,102185.0,-26218.0,2.0
+Tables,Express Air,5,12566.0,-2290.0,2.4

@@ -1,0 +1,5 @@
+discount_band,order_lines,margin_pct,pct_lines_losing_money
+0-2%,2327,12.4,47.2
+3-5%,2335,11.7,48.8
+6-8%,2209,8.0,53.0
+9%+,1528,7.5,56.1
